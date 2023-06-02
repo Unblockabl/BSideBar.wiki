@@ -1,6 +1,6 @@
 Welcome to the BSideBar wiki!
 
-To use BSideBar, download the source code from the releases page and put BSideBar.jar inside the plugins folder of your server.
+To use BSideBar, download BSideBar.jar and put it inside the plugins folder of your server.
 Then, add BSideBar as a dependency, (here is how to do it on InteliJ Idea):
 
 Go to File -> Project structure
