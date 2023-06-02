@@ -4,12 +4,15 @@ To use BSideBar, download the source code from the releases page and put BSideBa
 Then, add BSideBar as a dependency, (here is how to do it on InteliJ Idea):
 
 Go to File -> Project structure
+
 ![image](https://github.com/Unblockabl/BSideBar/assets/82702406/c8a34d76-667a-446e-8986-61f1aeeaa158)
 
 Then select libraries
+
 ![image](https://github.com/Unblockabl/BSideBar/assets/82702406/450f782b-9d67-4a05-ac36-6824b9483fac)
 
 Press + and select Java
+
 ![image](https://github.com/Unblockabl/BSideBar/assets/82702406/0fde91b5-6894-4d1a-ab5b-2e64a9d9e52d)
 
 In the file selector, select BSideBar.jar then click apply and OK.
