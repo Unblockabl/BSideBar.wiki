@@ -28,7 +28,9 @@ In a class of your choice (usually main) you will need this code:
 You will need to register for the OnJoin event and put one of the below inside.
 
 `sideBarApi.createStaticSideBar(e.getPlayer(), "&4Side &7Bar Title", new String[] {"line1", "line2", "PlayerName: %player_name%"});`,
+
 That will create a sidebar that ONLY updates when the player joins. The other one:
 
 `sideBarApi.createDynamicSideBar(e.getPlayer(), "Dynamic &4Title", new String[] {"line1", "line2", "%player_x%", "%player_y%"}, 5);`,
+
 That will create a sidebar that updates every five ticks.
